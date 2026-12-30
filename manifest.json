@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "FIT ORA | كوتش فيت للتدريب",
+  "short_name": "FIT ORA",
+  "description": "برامج تدريبية وأنظمة غذائية مرنة مصممة لهدفك مع متابعة يومية وحاسبة سعرات وماكروز.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080a0b",
+  "theme_color": "#080a0b",
+  "categories": ["fitness", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
